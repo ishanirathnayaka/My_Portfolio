@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 
 const Hero = ({ scrollToSection }) => {
-  const texts = ["Hi, I'm Alex Morgan", "I'm a Frontend Developer", "UI/UX Designer"];
+  const texts = [" Ishani Rathnayaka",];
   const [currentText, setCurrentText] = useState('');
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
@@ -43,7 +43,7 @@ const Hero = ({ scrollToSection }) => {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">
-            <span className="typewriter">{currentText}</span>
+            Hi, I'm <br></br> <span className="typewriter">{currentText}</span>
           </h1>
           <p className="hero-subtitle">Frontend Developer & UI/UX Designer</p>
           <p className="hero-description">

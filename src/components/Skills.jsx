@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaNode, FaJava, FaPython, FaDatabase } from 'react-icons/fa';
+import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaNode, FaJava, FaPython, FaDatabase, FaGitAlt } from 'react-icons/fa';
 import { SiSpringboot, SiMysql, SiMongodb, SiFirebase } from 'react-icons/si';
 
 const Skills = () => {
@@ -33,6 +33,12 @@ const Skills = () => {
         { name: "MySQL", icon: <SiMysql color="#4479A1" /> },
         { name: "MongoDB", icon: <SiMongodb color="#47A248" /> },
         { name: "Firebase", icon: <SiFirebase color="#FFCA28" /> }
+      ]
+    },
+    {
+      title: "Version Control",
+      skills: [
+        { name: "Git", icon: <FaGitAlt color="#F05032" /> }
       ]
     }
   ];
